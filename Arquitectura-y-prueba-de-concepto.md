@@ -6,7 +6,7 @@
 ![](https://github.com/nicolastpi01/IndigoGrafica/blob/main/imagenes/Diagrama%20en%20blanco.png?raw=true)
 
 ## Esquema de la base de datos
-![](https://github.com/tip-2020-c1-grupo1/refugio-docs/blob/master/Imagenes/diagramaDeDatos.png)
+![](https://github.com/nicolastpi01/IndigoGrafica/blob/main/imagenes/esquemaDB.png)
 
 ## Casos de uso para la prueba de concepto
 * Como usuario quiero cargar un pedido.
