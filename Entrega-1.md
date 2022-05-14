@@ -3,17 +3,17 @@
 
 ## Casos de uso
 ### Realizar un pedido
-#### Pre-comdición
+#### Pre-condición
 N/A
 
 #### Escenario
 * Como usuario quiero realizar n pedidos.
 
 #### Post-condición
-* Se notifica al usuario que el pedido se realizó con exito.
+* Se notifica al usuario que el pedido se realizó con éxito.
 
 ### Consultar pedidos en estado "pendiente"
-#### Pre-comdición
+#### Pre-condición
 N/A
 
 #### Escenario
@@ -23,7 +23,7 @@ N/A
 * Se muestran en pantalla los pedidos pendientes (si los hay).
 
 ### Reservar un pedido
-#### Pre-comdición
+#### Pre-condición
 * Tiene que haber al menos un pedido cargado por un usuario.
 * Se debe consultar pedidos realizados.
 
