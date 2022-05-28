@@ -1,5 +1,5 @@
 ## Casos de uso a alto nivel
-<img src="https://github.com/nicolastpi01/IndigoGrafica/blob/main/imagenes/Diagrama%20entrega%201.png" width="350" height="200"/>
+<img src="https://github.com/nicolastpi01/IndigoGrafica/blob/main/imagenes/Diagrama%20entrega%201.png" width="800" height="250"/>
 
 ## Casos de uso
 ### Realizar un pedido
