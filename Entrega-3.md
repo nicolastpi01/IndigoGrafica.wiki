@@ -8,5 +8,5 @@
 
 ## Cliente o Encargado
 ### [Modificado] Consultar pedidos
-* Como cliente o encargado, quiero consultar los pedidos mis realizados.
-* El sistema deberá mostrar en pantalla los pedidos realizados. En Caso de no haber realizado ningún pedido.
+* Como cliente o encargado, quiero consultar mis pedidos realizados.
+* El sistema deberá mostrar en pantalla los pedidos realizados. En caso de no haber realizado ningún pedido... ????
