@@ -4,9 +4,9 @@
 ## Encargado
 ### [Nuevo] Resolver pedidos
 * Como encargado, quiero seleccionar un pedido reservado y resolverlo.
-* El sistema deberá actualizar el pedido agregando las imágenes ingresadas por el cliente.
+* El sistema deberá marcar el pedido como "resuelto".
 
 ## Cliente o Encargado
 ### [Modificado] Consultar pedidos
 * Como cliente o encargado, quiero consultar los pedidos mis realizados.
-* El sistema deberá mostrar en pantalla los pedidos realizados. En Caso de no haber realizado ningun pedido.
+* El sistema deberá mostrar en pantalla los pedidos realizados. En Caso de no haber realizado ningún pedido.
