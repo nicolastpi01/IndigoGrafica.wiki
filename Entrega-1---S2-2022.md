@@ -12,4 +12,4 @@
 
 ### Cambios a destacar
 * Se reorganizaron los datos de las pantallas de alta de pedidos, pedidos pendientes y pedidos reservados para facilitar su lectura.
-* Se agregaron labels con el fin de ayudar al usuario a saber que acciones puede realizaren las pantallas anteriormente mencionadas.
+* Se agregaron labels con el fin de ayudar al usuario a saber que acciones puede realizar en las pantallas anteriormente mencionadas.
