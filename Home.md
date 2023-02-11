@@ -1,1 +1,1 @@
-Welcome to the IndigoGrafica wiki!
+Bienvenido a la wiki de IndigoGrafica!
