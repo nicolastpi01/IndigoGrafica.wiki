@@ -2,10 +2,11 @@ Bienvenido a la wiki de IndigoGrafica!
 
 <img src="https://github.com/nicolastpi01/IndigoGrafica/blob/main/imagenes/herramienta-de-diseno.gif" width="200" height="200">
 
-## Cliente
-### [Nuevo] Revisión de pedido
-* Como cliente, quiero expresar mi satisfacción con la solución de mi pedido.
-* El sistema deberá modificar el estado del mismo ya sea por aprobación o rechazo.
+## Proposito:
+* El proposito de este desarrollo de soft. es ayudar a una empresa del rubro diseño grafico en la gestión y resolución diaria de sus tareas. 
+* Siendo estas tareas las usuales del rubro
+
+** Ejemplo: Folleteria, Logos, Fotos, etc  (poner mas casos)
 
 ## Editor
 ### [Nuevo] Notificar pago
